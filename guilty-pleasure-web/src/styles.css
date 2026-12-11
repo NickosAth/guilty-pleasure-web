@@ -418,6 +418,10 @@ h1, h2, h3 {
   background: rgba(255, 255, 255, 0.035);
 }
 
+.auth-switch-login-only {
+  display: none;
+}
+
 .auth-switch button {
   min-height: 40px;
   border: 0;
